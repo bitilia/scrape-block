@@ -1,0 +1,2 @@
+fonttools>=4.40
+brotli>=1.0        # required for reading/writing .woff2

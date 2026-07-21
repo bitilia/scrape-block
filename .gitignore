@@ -1,0 +1,7 @@
+# Generated fonts, mappings, demos
+out/
+
+__pycache__/
+*.pyc
+.venv/
+venv/
